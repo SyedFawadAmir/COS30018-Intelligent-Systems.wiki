@@ -1,1 +1,1 @@
-[Task6.pdf](https://github.com/user-attachments/files/17281662/Task6.pdf)
+[Task6.docx](https://github.com/user-attachments/files/17415038/Task6.docx)
